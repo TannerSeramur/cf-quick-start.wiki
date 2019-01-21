@@ -5,3 +5,6 @@ Welcome to the 401-midterm wiki!
 * create documentation
 * add desired content
 * `npm publish` to publish 
+### populate file directories:
+[fs.mkdir](https://nodejs.org/api/fs.html#fs_fs_mkdir_path_options_callback)
+* this appears to be the mehtodology we'd use to populate our scaffold / build for new app
