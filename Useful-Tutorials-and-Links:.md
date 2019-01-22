@@ -4,6 +4,7 @@ Welcome to the 401-midterm wiki!
 * `npm init`, add details
 * create documentation
 * add desired content
+* `npm adduser` to login and verify email address
 * `npm publish` to publish 
 ### populate file directories:
 [fs.mkdir](https://nodejs.org/api/fs.html#fs_fs_mkdir_path_options_callback)
