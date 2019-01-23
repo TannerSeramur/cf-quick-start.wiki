@@ -1,0 +1,8 @@
+- Put something in app.js(on module side) to find root directory(there should be a package that does this) of the file the - node module is imported into
+- Do a for each to app.use each file
+- Create mongo.js package
+- Create supergoose package
+- Update module files to require those in
+- Change the static route for jsdocs to /module-docs
+- Should start setting up manifest files. This can be done separately from the other stuff
+- Library that finds file tree?
