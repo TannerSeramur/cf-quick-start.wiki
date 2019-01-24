@@ -11,3 +11,5 @@
 - Tests
 - Tests for API server
 - Tests for individual repos
+- make sure the package info for the api server is added to a package-json
+- 
