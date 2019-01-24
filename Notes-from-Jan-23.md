@@ -1,0 +1,13 @@
+- Becca and Ryan's work won't work because of permission! Boo.
+- To fix this, need to undo the work done in the API-Server package today, and add symlinks to the copy functionality in our cli package
+- .env and mongo links need to be added to the non-package API-Server
+- Figure out why gitignore is coming over as npmignore 
+- Make sure all files are coming over correctly
+- Docs
+- Presentation
+- Take out q server if we won't have time to clean it up
+- Github permissions?
+  - Or give people an option to run the CLI commands in a pre-created repo
+- Tests
+- Tests for API server
+- Tests for individual repos
